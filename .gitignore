@@ -1,0 +1,10 @@
+# Backend
+job-portal-backend/target/
+job-portal-backend/.mvn/
+job-portal-backend/*.log
+
+# Env files
+.env
+
+# IDE
+.idea/
